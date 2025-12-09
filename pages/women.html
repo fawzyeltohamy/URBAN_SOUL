@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Collection - URBĀN SOUL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html"><span class="brand-logo">URBĀN SOUL</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="men.html">Men</a></li>
+                            <li><a class="dropdown-item active" href="women.html">Women</a></li>
+                            <li><a class="dropdown-item" href="kids.html">Kids</a></li>
+                            <li><a class="dropdown-item" href="accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="new_arrivals.html">New</a></li>
+                    <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart (0)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="page-content">
+        <div class="container py-5">
+            <!-- Breadcrumb -->
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="shop.html">Shop</a></li>
+                    <li class="breadcrumb-item active">Women</li>
+                </ol>
+            </nav>
+
+            <!-- Category Header -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h1 class="display-4 fw-bold mb-3">WOMEN'S COLLECTION</h1>
+                    <p class="lead text-muted">Bold streetwear styles for women who lead</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Sidebar Filters -->
+                <div class="col-lg-3 mb-4">
+                    <!-- Category Filter -->
+                    <div class="filter-section">
+                        <h6>PRODUCT TYPE</h6>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="women1">
+                            <label class="form-check-label" for="women1">Hoodies & Sweatshirts</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="women2">
+                            <label class="form-check-label" for="women2">T-Shirts & Tops</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="women3">
+                            <label class="form-check-label" for="women3">Pants & Leggings</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="women4">
+                            <label class="form-check-label" for="women4">Jackets & Coats</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="women5">
+                            <label class="form-check-label" for="women5">Skirts & Dresses</label>
+                        </div>
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div class="filter-section">
+                        <h6>PRICE RANGE</h6>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wprice1">
+                            <label class="form-check-label" for="wprice1">Under $50</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wprice2">
+                            <label class="form-check-label" for="wprice2">$50 - $100</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wprice3">
+                            <label class="form-check-label" for="wprice3">$100 - $150</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wprice4">
+                            <label class="form-check-label" for="wprice4">$150+</label>
+                        </div>
+                    </div>
+
+                    <!-- Size Filter -->
+                    <div class="filter-section">
+                        <h6>SIZE</h6>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wsize1">
+                            <label class="form-check-label" for="wsize1">XS</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wsize2">
+                            <label class="form-check-label" for="wsize2">S</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wsize3">
+                            <label class="form-check-label" for="wsize3">M</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wsize4">
+                            <label class="form-check-label" for="wsize4">L</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wsize5">
+                            <label class="form-check-label" for="wsize5">XL</label>
+                        </div>
+                    </div>
+
+                    <!-- Color Filter -->
+                    <div class="filter-section">
+                        <h6>COLOR</h6>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wcolor1">
+                            <label class="form-check-label" for="wcolor1">Black</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wcolor2">
+                            <label class="form-check-label" for="wcolor2">White</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wcolor3">
+                            <label class="form-check-label" for="wcolor3">Gray</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wcolor4">
+                            <label class="form-check-label" for="wcolor4">Pink</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="wcolor5">
+                            <label class="form-check-label" for="wcolor5">Beige</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="col-lg-9">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <p class="text-muted mb-0">Showing 12 products</p>
+                        <select class="form-select w-auto">
+                            <option>Sort by: Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest First</option>
+                            <option>Best Selling</option>
+                        </select>
+                    </div>
+
+                    <div class="row g-4">
+                        <!-- Product 1 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="position-relative">
+                                    <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Cropped Hoodie.jpg" alt="Cropped Hoodie"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                    <span class="position-absolute top-0 start-0 m-2 badge-new">NEW</span>
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Cropped Hoodie</h5>
+                                    <p class="text-muted small">Relaxed fit style</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #d4a5a5;"></span>
+                                        <span class="color-dot" style="background: #c9b5a0;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$79.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/High-Waist Leggings.jpg" alt="High-Waist Leggings"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">High-Waist Leggings</h5>
+                                    <p class="text-muted small">Athletic stretch</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #555;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$64.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="position-relative">
+                                    <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Oversized Graphic Tee...jpg" alt="Oversized Graphic Tee"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                    <span class="position-absolute top-0 start-0 m-2 badge-sale">SALE</span>
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Oversized Graphic Tee</h5>
+                                    <p class="text-muted small">Street art design</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-light border"></span>
+                                        <span class="color-dot bg-dark"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="fw-bold">$34.99</span>
+                                            <span class="text-muted text-decoration-line-through small ms-2">$49.99</span>
+                                        </div>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Puffer Jacket.jpg" alt="Puffer Jacket"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Puffer Jacket</h5>
+                                    <p class="text-muted small">Insulated warmth</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #c9b5a0;"></span>
+                                        <span class="color-dot" style="background: #2d5016;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$179.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Cargo Utility Pants.jpg" alt="Cargo Pants"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Cargo Pants</h5>
+                                    <p class="text-muted small">Utility pockets</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #c9b5a0;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$99.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Sports Bra Set.jpg" alt="Sports Bra Set"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Sports Bra Set</h5>
+                                    <p class="text-muted small">High support</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #555;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$54.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Zip-Up Hoodie.jpg" alt="Zip-Up Hoodie"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Zip-Up Hoodie</h5>
+                                    <p class="text-muted small">Soft fleece</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot" style="background: #7f8c8d;"></span>
+                                        <span class="color-dot bg-dark"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$89.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Mini Skirt.jpg" alt="Mini Skirt"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Mini Skirt</h5>
+                                    <p class="text-muted small">Denim style</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot" style="background: #34495e;"></span>
+                                        <span class="color-dot bg-dark"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$59.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 9 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="position-relative">
+                                    <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Windbreakerwomen.jpg" alt="Windbreaker"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                    <span class="position-absolute top-0 start-0 m-2 badge-new">NEW</span>
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Windbreaker</h5>
+                                    <p class="text-muted small">Lightweight shell</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #d4a5a5;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$119.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 10 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Jogger Set (2).jpg" alt="Jogger Set"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Jogger Set</h5>
+                                    <p class="text-muted small">Matching top & bottom</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot" style="background: #555;"></span>
+                                        <span class="color-dot bg-dark"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$129.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 11 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Tank Top 3-Pack.jpg" alt="Tank Top 3-Pack"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Tank Top 3-Pack</h5>
+                                    <p class="text-muted small">Essential basics</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-light border"></span>
+                                        <span class="color-dot" style="background: #666;"></span>
+                                        <span class="color-dot bg-dark"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$44.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 12 -->
+                        <div class="col-md-4">
+                            <div class="product-card">
+                                <div class="product-image" style="height: 300px; overflow: hidden;">
+                                 <img src="../img/Biker Shorts.jpg" alt="Biker Shorts"  
+                                 class="img-fluid w-100 h-100" style="object-fit: cover;">
+                                </div>
+                                <div class="product-info p-3">
+                                    <h5 class="product-title">Biker Shorts</h5>
+                                    <p class="text-muted small">High compression</p>
+                                    <div class="color-options mb-2">
+                                        <span class="color-dot bg-dark"></span>
+                                        <span class="color-dot" style="background: #7f8c8d;"></span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold">$39.99</span>
+                                        <a href="" class="btn btn-dark btn-sm">View</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">URBĀN SOUL</h5>
+                    <p class="text-light">Authentic streetwear for the modern generation.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Shop</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="men.html" class="text-light text-decoration-none">Men</a></li>
+                        <li><a href="women.html" class="text-light text-decoration-none">Women</a></li>
+                        <li><a href="kids.html" class="text-light text-decoration-none">Kids</a></li>
+                        <li><a href="accessories.html" class="text-light text-decoration-none">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="faq.html" class="text-light text-decoration-none">FAQ</a></li>
+                        <li><a href="size_chart.html" class="text-light text-decoration-none">Size Chart</a></li>
+                        <li><a href="shipping.html" class="text-light text-decoration-none">Shipping</a></li>
+                        <li><a href="privacy.html" class="text-light text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Connect</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 border-light">
+            <p class="text-center text-light mb-0">© 2025 URBĀN SOUL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

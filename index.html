@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBĀN SOUL - Streetwear Fashion</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="brand-logo">URBĀN SOUL</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/shop.html">Shop</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="pages/men.html">Men</a></li>
+                            <li><a class="dropdown-item" href="pages/women.html">Women</a></li>
+                            <li><a class="dropdown-item" href="pages/kids.html">Kids</a></li>
+                            <li><a class="dropdown-item" href="pages/accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="pages/new_arrivals.html">New</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/offers.html">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/cart.html">Cart (0)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="display-2 fw-bold text-white mb-4 fade-in">STREET CULTURE</h1>
+                    <p class="lead text-light mb-4">Discover the latest in urban streetwear. Bold designs, premium
+                        quality, authentic style.</p>
+                    <a href="pages/shop.html" class="btn btn-light btn-lg px-5">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Shop By Category</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <div class="category-image" style="overflow: hidden">
+                            <img src="img/men.jpg" alt="MEN" class="img-fluid" style="object-fit: cover" />
+                        </div>
+                        <div class="category-overlay">
+                            <h3 class="text-white">MEN</h3>
+                            <a href="pages/men.html" class="btn btn-outline-light">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <div class="category-image" style="overflow: hidden">
+                            <img src="img/women.jpg" alt="WOMEN" class="img-fluid" style="object-fit: cover" />
+                        </div>
+                        <div class="category-overlay">
+                            <h3 class="text-white">WOMEN</h3>
+                            <a href="pages/women.html" class="btn btn-outline-light">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <div class="category-image" style="overflow: hidden">
+                            <img src="img/kids.jpg" alt="KIDS" class="img-fluid" style="object-fit: cover" />
+                        </div>
+                        <div class="category-overlay">
+                            <h3 class="text-white">KIDS</h3>
+                            <a href="pages/kids.html" class="btn btn-outline-light">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <div class="category-image" style="overflow: hidden">
+                            <img src="img/Accessories.jpg" alt="ACCESSORIES" class="img-fluid"
+                                style="object-fit: cover" />
+                        </div>
+                        <div class="category-overlay">
+                            <h3 class="text-white">ACCESSORIES</h3>
+                            <a href="pages/accessories.html" class="btn btn-outline-light">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <h2 class="fw-bold">Best Sellers</h2>
+                <a href="pages/best_sellers.html" class="text-decoration-none">View All →</a>
+            </div>
+            <div class="row g-4">
+                <!-- Product Card 1 -->
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <div class="product-image" style="overflow: hidden">
+                            <img src="img/classic black hoodie.jpg" alt="Classic Black Hoodie"
+                                class="img-fluid w-100 h-100" style="object-fit: cover" />
+                        </div>
+                        <div class="product-info p-3">
+                            <h5 class="product-title">Classic Black Hoodie</h5>
+                            <p class="text-muted small">Premium cotton blend</p>
+                            <div class="color-options mb-2">
+                                <span class="color-dot bg-dark"></span>
+                                <span class="color-dot" style="background: #666;"></span>
+                                <span class="color-dot" style="background: #999;"></span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">$89.99</span>
+                                <a href="" class="btn btn-dark btn-sm">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <div class="product-image" style="overflow: hidden">
+                            <img src="img/Urban Cargo Pants.jpg" alt="Urban Cargo Pants" class="img-fluid w-100 h-100"
+                                style="object-fit: cover" />
+                        </div>
+                        <div class="product-info p-3">
+                            <h5 class="product-title">Urban Cargo Pants</h5>
+                            <p class="text-muted small">Relaxed fit streetwear</p>
+                            <div class="color-options mb-2">
+                                <span class="color-dot bg-dark"></span>
+                                <span class="color-dot" style="background: #2d5016;"></span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">$119.99</span>
+                                <a href="" class="btn btn-dark btn-sm">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <div class="product-image" style="overflow: hidden">
+                            <img src="img/Denim Jacket.jpg" alt="Denim Jacket" class="img-fluid w-100 h-100"
+                                style="object-fit: cover" />
+                        </div>
+                        <div class="product-info p-3">
+                            <h5 class="product-title">Denim Jacket</h5>
+                            <p class="text-muted small">Limited edition print</p>
+                            <div class="color-options mb-2">
+                                <span class="color-dot bg-light border"></span>
+                                <span class="color-dot bg-dark"></span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">$49.99</span>
+                                <a href="" class="btn btn-dark btn-sm">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="col-md-3">
+                    <div class="product-card">
+                        <img src="img/Bomber Jacket Youth.jpg" alt="Bomber Jacket Youth" class="img-fluid w-100 h-120"
+                            style="object-fit: cover" />
+                    </div>
+                    <div class="product-info p-3">
+                        <h5 class="product-title">Bomber Jacket Youth</h5>
+                        <p class="text-muted small">Water-resistant fabric</p>
+                        <div class="color-options mb-2">
+                            <span class="color-dot bg-dark"></span>
+                            <span class="color-dot" style="background: #9ecc81;"></span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold">$159.99</span>
+                            <a href="" class="btn btn-dark btn-sm">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <div class="feature-icon mb-3">✓</div>
+                    <h5>Free Shipping</h5>
+                    <p class="text-light">On orders over $100</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-icon mb-3">↻</div>
+                    <h5>Easy Returns</h5>
+                    <p class="text-light">30-day return policy</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-icon mb-3">★</div>
+                    <h5>Premium Quality</h5>
+                    <p class="text-light">Authentic streetwear</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-icon mb-3">♥</div>
+                    <h5>Customer Support</h5>
+                    <p class="text-light">24/7 assistance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">URBĀN SOUL</h5>
+                    <p class="text-light">Authentic streetwear for the modern generation.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Shop</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="pages/men.html" class="text-light text-decoration-none">Men</a></li>
+                        <li><a href="pages/women.html" class="text-light text-decoration-none">Women</a></li>
+                        <li><a href="pages/kids.html" class="text-light text-decoration-none">Kids</a></li>
+                        <li><a href="pages/accessories.html" class="text-light text-decoration-none">Accessories</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="pages/faq.html" class="text-light text-decoration-none">FAQ</a></li>
+                        <li><a href="pages/size_chart.html" class="text-light text-decoration-none">Size Chart</a></li>
+                        <li><a href="pages/shipping.html" class="text-light text-decoration-none">Shipping</a></li>
+                        <li><a href="pages/privacy.html" class="text-light text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Connect</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="pages/about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="pages/contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 border-light">
+            <p class="text-center text-light mb-0">© 2025 URBĀN SOUL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle (includes Popper) - Only for collapse/dropdown CSS classes -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
